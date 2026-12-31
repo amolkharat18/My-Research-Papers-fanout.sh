@@ -14,7 +14,7 @@
 - What limitations later architectures had to overcome.
 
 ---
-तुम्ही उघडलेल्या“The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain” या पानावर 1958 मध्ये Frank Rosenblatt यांनी मांडलेल्या Perceptron या कृत्रिम बुद्धिमत्तेच्या मूलभूत संकल्पनेचे स्पष्टीकरण दिले आहे.
+The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain या पानावर 1958 मध्ये Frank Rosenblatt यांनी मांडलेल्या Perceptron या कृत्रिम बुद्धिमत्तेच्या मूलभूत संकल्पनेचे स्पष्टीकरण दिले आहे.
 
 मुख्य मुद्द्यांचा मराठीत सारांश
 
